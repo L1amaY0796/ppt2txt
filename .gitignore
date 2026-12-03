@@ -1,0 +1,9 @@
+/ppt2txt
+*.test
+*.out
+*.pptx
+*.pptm
+*.ppsx
+*.potx
+*.ppt
+*:Zone.Identifier
