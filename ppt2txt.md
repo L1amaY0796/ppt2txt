@@ -1,10 +1,10 @@
 # `ppt2txt` 系統規格書與實作指南 (Linux CLI)
 
-`ppt2txt` 是 Linux 終端機的簡報純文字擷取工具。它只提取文字，忽略排版、圖片與多媒體，方便搭配 `grep`、`fzf`、`ripgrep` 等工具做管線搜尋。
+`ppt2txt` 是 Linux 終端機的簡報純文字擷取工具。它只提取文字，忽略排版、圖片與多媒體，可搭配 `grep`、`fzf`、`ripgrep` 等工具做 pipe 搜尋。
 
 ---
 
-## 一、 系統規格書 (Specification)
+## 一、 Spec
 
 ### 1. v1 範圍
 
